@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "TabHop",
+  "version": "1.0.0",
+  "description": "Shows a QR code of the current tab URL. Scan the code to open the same page on a different device.",
+  "permissions": ["activeTab"],
+  "action": {
+    "default_title": "Show QR code",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+L"
+      },
+      "description": "Show the QR code of the current tab"
+    }
+  }
+}
